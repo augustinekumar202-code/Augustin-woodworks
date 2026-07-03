@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse our custom woodwork gallery. Showcase photos of custom solid wood furniture, designer doors, and modular wardrobe layouts in Chintamani.">
+  <meta name="author" content="Augustin Woodworks & Traders">
+  
+  <title>Project Gallery | Augustin Woodworks & Traders</title>
+  
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header header-dark">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="header-logo" style="font-size: 1.25rem;">
+        Augustin <span>Woodworks</span>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero" style="background-image: url('assets/images/living_tvwall.jpg'); height: 50vh;" aria-label="Gallery Header">
+    <div class="hero-overlay" style="background: rgba(25, 30, 39, 0.85);"></div>
+    <div class="hero-content">
+      <div class="hero-tagline">Our Work</div>
+      <h1 class="hero-title" style="font-size: clamp(2rem, 4vw, 3rem);">Craftsmanship Gallery</h1>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Completed Woodwork & Projects</h2>
+        <p>Explore our recent modular furniture fabrications, solid wood doors, and material selections. Filter by category to view our expertise.</p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="gallery-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="home">Home Furniture</button>
+        <button class="filter-btn" data-filter="school">School Furniture</button>
+        <button class="filter-btn" data-filter="office">Office Furniture</button>
+        <button class="filter-btn" data-filter="trade">Timber Trading</button>
+      </div>
+
+      <!-- Gallery Grid (Populated dynamically by assets/js/gallery.js) -->
+      <div id="gallery-grid" class="gallery-grid">
+        <div style="grid-column: 1 / -1; text-align: center; padding: 40px 0;">
+          <p>Loading projects showcase...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image gallery lightbox">
+    <button id="lightbox-close" class="lightbox-btn lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <button id="lightbox-prev" class="lightbox-btn lightbox-prev" aria-label="Previous Image">&lsaquo;</button>
+    
+    <div class="lightbox-content">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="">
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title">Project Title</h3>
+        <p id="lightbox-desc">Project Details</p>
+      </div>
+    </div>
+    
+    <button id="lightbox-next" class="lightbox-btn lightbox-next" aria-label="Next Image">&rsaquo;</button>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid grid-4">
+        <div>
+          <div class="footer-logo">Augustin <span>W&T</span></div>
+          <p style="font-size: 0.9rem; line-height: 1.6;">Premium custom furniture manufacturing, architectural wood doors, modular cabinetry, and raw timber traders in Chintamani.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">IG</a>
+            <a href="https://facebook.com" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer">FB</a>
+            <a href="https://pinterest.com" class="social-icon" aria-label="Pinterest" target="_blank" rel="noopener noreferrer">PIN</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services Catalog</a></li>
+            <li><a href="gallery.html">Project Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Info</h4>
+          <ul class="footer-links" style="font-size: 0.9rem;">
+            <li style="margin-bottom: 12px; display: flex; gap: 8px;">
+              <span>📍</span> Ward no 25, Sidlagatta road,<br>beside PVR silk showroom,<br>Chintamani - 5653125
+            </li>
+            <li style="margin-bottom: 12px; display: flex; gap: 8px;">
+              <span>📞</span> Anthony Swamy: 9448310927<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Office Contact: 9036631984
+            </li>
+            <li style="margin-bottom: 12px; display: flex; gap: 8px;">
+              <span>✉️</span> augustinekumar202@gmail.com
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours of Operation</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 8px;">Monday - Saturday: 9:00 AM - 7:00 PM</p>
+          <p style="font-size: 0.9rem; margin-bottom: 8px;">Sunday: Closed</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Augustin Woodworks & Traders. All rights reserved.</div>
+        <div>
+          <a href="#" style="margin-right: 15px;">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top" id="back-to-top">↑</button>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

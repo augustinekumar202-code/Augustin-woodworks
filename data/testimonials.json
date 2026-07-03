@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Kiran & Priya",
+    "project": "Modern Modular Kitchen",
+    "review": "Augustin Woodworks did an outstanding job with our modular kitchen cabinets. The gray glossy panels, layout flow, and soft-close mechanisms are top quality. Anthony Swamy gave us the best design advice!",
+    "rating": 5,
+    "image": "assets/images/kitchen_cabinet.jpg"
+  },
+  {
+    "name": "Rajesh Gowda",
+    "project": "Bespoke Teak Pooja Double Doors",
+    "review": "The solid teakwood double doors carved by Anthony and his team are a work of art. The gold-carved details and heavy brass locks feel premium. They are the centerpiece of our home.",
+    "rating": 5,
+    "image": "assets/images/living_door.jpg"
+  },
+  {
+    "name": "Sanjay & Neha",
+    "project": "Fluted Headboard Bed & Wardrobe",
+    "review": "Our bedroom custom bed frame and wardrobe are perfect. The wood seasoning is excellent, and the ribbed headboard detailing looks modern and premium. Deliveries were exactly on schedule.",
+    "rating": 5,
+    "image": "assets/images/bedroom_bed.jpg"
+  }
+]

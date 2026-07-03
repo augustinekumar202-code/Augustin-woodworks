@@ -1,0 +1,371 @@
+[
+  {
+    "id": "project-1",
+    "title": "Modern Modular Kitchen Layout",
+    "category": "home",
+    "year": "2026",
+    "description": "Bespoke high-gloss modular kitchen cabinets featuring integrated appliance storage, gas burner installation, black granite countertop, and soft-close drawer slides.",
+    "image": "assets/images/kitchen_cabinet.jpg",
+    "thumbnail": "assets/images/kitchen_cabinet.jpg"
+  },
+  {
+    "id": "project-2",
+    "title": "Bespoke Teak Entrance Double Doors",
+    "category": "home",
+    "year": "2026",
+    "description": "Handcrafted solid teakwood double doors featuring customized carvings, brass handles, a gold-decorated archway frame, and a custom side TV unit partition.",
+    "image": "assets/images/living_door.jpg",
+    "thumbnail": "assets/images/living_door.jpg"
+  },
+  {
+    "id": "project-3",
+    "title": "Under-Stairs Cabinetry & Gold Screen",
+    "category": "home",
+    "year": "2025",
+    "description": "Custom space-saving drawers fitted under the staircase, paired with a custom geometric gold-finished divider screen and polished marble flooring.",
+    "image": "assets/images/living_understairs.jpg",
+    "thumbnail": "assets/images/living_understairs.jpg"
+  },
+  {
+    "id": "project-4",
+    "title": "Fluted Teak Bed & Side Cabinets",
+    "category": "home",
+    "year": "2025",
+    "description": "A customized double bed platform featuring a modern ribbed/fluted headboard design, warm backlighting panel, matching side drawers, and a built-in mirror closet unit.",
+    "image": "assets/images/bedroom_bed.jpg",
+    "thumbnail": "assets/images/bedroom_bed.jpg"
+  },
+  {
+    "id": "project-5",
+    "title": "L-Shaped Modular Kitchen & Wood Door",
+    "category": "home",
+    "year": "2026",
+    "description": "A spacious kitchen remodel displaying high-gloss modern cabinets, chimney extraction system, black granite top, and a customized solid wood entry door with sleek horizontal details.",
+    "image": "assets/images/kitchen_door.jpg",
+    "thumbnail": "assets/images/kitchen_door.jpg"
+  },
+  {
+    "id": "project-6",
+    "title": "Premium Walnut Master Bedroom Wardrobe",
+    "category": "home",
+    "year": "2025",
+    "description": "Custom floor-to-ceiling modular wardrobe cabinets with wood grain panels and vertical handles, optimizing corner spaces and storage depth.",
+    "image": "assets/images/bedroom_wardrobe.jpg",
+    "thumbnail": "assets/images/bedroom_wardrobe.jpg"
+  },
+  {
+    "id": "project-7",
+    "title": "Polished Teakwood Living Room Media Center",
+    "category": "home",
+    "year": "2026",
+    "description": "A customized television wall console showing a wood panel backing, built-in drawer units, and matching glass-enclosed display shelves.",
+    "image": "assets/images/living_tvwall.jpg",
+    "thumbnail": "assets/images/living_tvwall.jpg"
+  },
+  {
+    "id": "project-8",
+    "title": "Contemporary Sliding Wardrobe & Bed Platform",
+    "category": "home",
+    "year": "2026",
+    "description": "A custom bedroom setup featuring a space-saving gray textured sliding door wardrobe with integrated top cabinets and matching bed frame sides.",
+    "image": "assets/images/bedroom_sliding_wardrobe.jpg",
+    "thumbnail": "assets/images/bedroom_sliding_wardrobe.jpg"
+  },
+  {
+    "id": "project-9",
+    "title": "Luxury Master Bed & Dark Oak Wardrobes",
+    "category": "home",
+    "year": "2025",
+    "description": "A spacious master suite featuring custom dark oak wardrobe systems, customized side drawers, a cushioned headboard support wall, and a custom bed frame.",
+    "image": "assets/images/bedroom_master.jpg",
+    "thumbnail": "assets/images/bedroom_master.jpg"
+  },
+  {
+    "id": "project-10",
+    "title": "Spacious Guest Suite & Light Oak Wall Paneling",
+    "category": "home",
+    "year": "2026",
+    "description": "Custom light-colored vertical wall paneling accents, matching wood slide wardrobes, and a platform bed set in a modern high-end guest room.",
+    "image": "assets/images/bedroom_spacious.jpg",
+    "thumbnail": "assets/images/bedroom_spacious.jpg"
+  },
+  {
+    "id": "project-11",
+    "title": "Teak Ribbed Wall Panel & Side Desk",
+    "category": "home",
+    "year": "2025",
+    "description": "Custom bedroom study corner featuring a vertical ribbed wood panel backing, floating study desk drawer, and a matching custom platform bed unit.",
+    "image": "assets/images/bedroom_desk.jpg",
+    "thumbnail": "assets/images/bedroom_desk.jpg"
+  },
+  {
+    "id": "project-12",
+    "title": "Custom Dual-Tone Bedroom Sliding Wardrobe",
+    "category": "home",
+    "year": "2026",
+    "description": "A spacious dual-tone grey and beige sliding wardrobe system, with matching custom wood door frames and timber paneled ceiling overlays.",
+    "image": "assets/images/bedroom_light_wardrobe.jpg",
+    "thumbnail": "assets/images/bedroom_light_wardrobe.jpg"
+  },
+  {
+    "id": "project-13",
+    "title": "Architectural Wooden Ceiling Paneling",
+    "category": "home",
+    "year": "2026",
+    "description": "Premium bedroom ceiling paneling detailing showing natural teakwood slats, integrated spotlights, and a designer fan mounting center.",
+    "image": "assets/images/ceiling_woodwork.jpg",
+    "thumbnail": "assets/images/ceiling_woodwork.jpg"
+  },
+  {
+    "id": "project-14",
+    "title": "Bespoke Bedroom TV Console & Vanity Desk",
+    "category": "home",
+    "year": "2025",
+    "description": "A luxury master suite TV wall panel featuring dark oak side shelves, a floating storage console drawer, and a matching built-in writing desk.",
+    "image": "assets/images/bedroom_tvwall.jpg",
+    "thumbnail": "assets/images/bedroom_tvwall.jpg"
+  },
+  {
+    "id": "project-15",
+    "title": "Modern Bed Platform & Padded Headboard Panel",
+    "category": "home",
+    "year": "2026",
+    "description": "A custom platform bed layout showing a vertical padded velvet headboard, matching wood nightstands, custom sliding closets, and polished flooring details.",
+    "image": "assets/images/bedroom_suite.jpg",
+    "thumbnail": "assets/images/bedroom_suite.jpg"
+  },
+  {
+    "id": "project-16",
+    "title": "Solid Teak Door & Custom Corner Closet",
+    "category": "home",
+    "year": "2026",
+    "description": "Solid polished wood entryway door with inlaid metal strips, matching side wood-grain corner closets, and dark sliding wardrobe layout.",
+    "image": "assets/images/bedroom_door_wardrobe.jpg",
+    "thumbnail": "assets/images/bedroom_door_wardrobe.jpg"
+  },
+  {
+    "id": "project-17",
+    "title": "Ribbed Oak TV Wall Panel & Writing Desk",
+    "category": "home",
+    "year": "2025",
+    "description": "Custom bedroom wall paneling detailing vertical ribbed panels, floating media drawers, and a sleek modern writing desk unit.",
+    "image": "assets/images/bedroom_panel_tv.jpg",
+    "thumbnail": "assets/images/bedroom_panel_tv.jpg"
+  },
+  {
+    "id": "project-18",
+    "title": "Dining Room Credenza & Glass Cabinets",
+    "category": "home",
+    "year": "2026",
+    "description": "Premium dining room storage setup showing gray glossy cabinets, polished black granite countertop, and custom upper display shelving units with brass profiles.",
+    "image": "assets/images/dining_credenza.jpg",
+    "thumbnail": "assets/images/dining_credenza.jpg"
+  },
+  {
+    "id": "project-19",
+    "title": "Solid Teak Pooja Doors & Gold Frame",
+    "category": "home",
+    "year": "2026",
+    "description": "Bespoke double wooden doors crafted for a home sanctuary, featuring an intricately carved golden frame and matching wall display cabinets.",
+    "image": "assets/images/living_gold_arch.jpg",
+    "thumbnail": "assets/images/living_gold_arch.jpg"
+  },
+  {
+    "id": "project-20",
+    "title": "Living Hall Partition & Archway Layout",
+    "category": "home",
+    "year": "2026",
+    "description": "A wide-angle view of a luxury living hall renovation featuring solid teak wood double doors, matching partition frames, and customized ceiling details.",
+    "image": "assets/images/living_gold_arch_wide.jpg",
+    "thumbnail": "assets/images/living_gold_arch_wide.jpg"
+  },
+  {
+    "id": "project-21",
+    "title": "3D Bedroom Interior Layout Render",
+    "category": "home",
+    "year": "2025",
+    "description": "An architectural 3D interior render depicting a master bedroom spatial design, custom partition slats, floating bed console, and vanity corner layout.",
+    "image": "assets/images/bedroom_render_3d.jpg",
+    "thumbnail": "assets/images/bedroom_render_3d.jpg"
+  },
+  {
+    "id": "project-22",
+    "title": "3D Circular Wood Ceiling Design Concept",
+    "category": "home",
+    "year": "2025",
+    "description": "An architectural 3D top-down render of a modern false ceiling, detailing customized circular wood trims and curved led backlight outlines.",
+    "image": "assets/images/ceiling_render_circle.jpg",
+    "thumbnail": "assets/images/ceiling_render_circle.jpg"
+  },
+  {
+    "id": "project-23",
+    "title": "3D Slatted Timber Ceiling Overlay Render",
+    "category": "home",
+    "year": "2025",
+    "description": "An architectural 3D render concept for a wood-slatted ceiling accent with recessed spotlight channels and timber wall overlays.",
+    "image": "assets/images/ceiling_render_slats.jpg",
+    "thumbnail": "assets/images/ceiling_render_slats.jpg"
+  },
+  {
+    "id": "project-24",
+    "title": "Varnished Wood Study Bench & Desk",
+    "category": "school",
+    "year": "2025",
+    "description": "Double-sided modular study desk and integrated wooden bench with high-gloss protective finish and sturdy black metal supports.",
+    "image": "assets/images/study_bench.jpg",
+    "thumbnail": "assets/images/study_bench.jpg"
+  },
+  {
+    "id": "project-25",
+    "title": "Custom Wood Reception Desk & Cladding",
+    "category": "office",
+    "year": "2026",
+    "description": "A luxury commercial office reception lobby showing a customized wooden curved reception counter, background strip lighting, and vertical slatted wood panels.",
+    "image": "assets/images/reception_desk.jpg",
+    "thumbnail": "assets/images/reception_desk.jpg"
+  },
+  {
+    "id": "project-26",
+    "title": "Intricate Teakwood Hand-Carving Block",
+    "category": "trade",
+    "year": "2026",
+    "description": "A close-up view of traditional handmade floral relief carvings executed on seasoned teak wood blocks for high-end door structures.",
+    "image": "assets/images/floral_carving.jpg",
+    "thumbnail": "assets/images/floral_carving.jpg"
+  },
+  {
+    "id": "project-27",
+    "title": "High Lobby Diagonal Timber Wall Panel",
+    "category": "office",
+    "year": "2025",
+    "description": "Custom interior architectural cladding featuring dark diagonal wood slats, gold accent inserts, and built-in counter panels for high-ceiling lobbies.",
+    "image": "assets/images/lobby_wall_panel.jpg",
+    "thumbnail": "assets/images/lobby_wall_panel.jpg"
+  },
+  {
+    "id": "project-28",
+    "title": "Colorful Study Desks & Metal Stands",
+    "category": "school",
+    "year": "2025",
+    "description": "Custom manufactured school desks with colorful laminated laminate tops (red, orange, and blue) supported by high-durability black iron stands.",
+    "image": "assets/images/study_desks_colorful.jpg",
+    "thumbnail": "assets/images/study_desks_colorful.jpg"
+  },
+  {
+    "id": "project-29",
+    "title": "Custom Carved Teakwood Assembly Benches",
+    "category": "school",
+    "year": "2026",
+    "description": "Seasoned teakwood sanctuary benches crafted for a public assembly hall, featuring decorative hand-carved gothic paneling and polished curved scrolls.",
+    "image": "assets/images/church_bench.jpg",
+    "thumbnail": "assets/images/church_bench.jpg"
+  },
+  {
+    "id": "project-30",
+    "title": "Polished Mahogany Speaker Pulpit",
+    "category": "school",
+    "year": "2025",
+    "description": "A bespoke wooden speaker podium finished in mahogany polish, with decorative contoured curves for church lecture halls.",
+    "image": "assets/images/speaker_pulpit.jpg",
+    "thumbnail": "assets/images/speaker_pulpit.jpg"
+  },
+  {
+    "id": "project-31",
+    "title": "Polished Teak Sanctuary Altar Table",
+    "category": "school",
+    "year": "2026",
+    "description": "Custom crafted polished teakwood altar table showing curved supporting pillars, matching modern wood panel backdrop, and custom side display shelves.",
+    "image": "assets/images/sanctuary_altar.jpg",
+    "thumbnail": "assets/images/sanctuary_altar.jpg"
+  },
+  {
+    "id": "project-32",
+    "title": "Traditional Wooden School Double Bench",
+    "category": "school",
+    "year": "2025",
+    "description": "Handmade classic double school bench and desk unit crafted completely with premium hardwood framing for institutional use.",
+    "image": "assets/images/study_desk_woodframe.jpg",
+    "thumbnail": "assets/images/study_desk_woodframe.jpg"
+  },
+  {
+    "id": "project-33",
+    "title": "Single Pupil Study Desk & Bench Unit",
+    "category": "school",
+    "year": "2025",
+    "description": "Bespoke compact single student desk and bench unit designed with dark metal stands and varnished solid timber boards.",
+    "image": "assets/images/study_desk_single.jpg",
+    "thumbnail": "assets/images/study_desk_single.jpg"
+  },
+  {
+    "id": "project-34",
+    "title": "Classic Office Teacher Desk with Drawers",
+    "category": "office",
+    "year": "2025",
+    "description": "Custom laminated office desk featuring lockable drawer units, cabinetry compartments, and a spacious light-grain desktop surface.",
+    "image": "assets/images/teacher_desk.jpg",
+    "thumbnail": "assets/images/teacher_desk.jpg"
+  },
+  {
+    "id": "project-35",
+    "title": "Premium Seasoned Timber Yard & Log Planks",
+    "category": "trade",
+    "year": "2026",
+    "description": "A high-density stack of seasoned, raw teak and hardwood planks at our timber yards, ready for custom carpentry fabrication.",
+    "image": "assets/images/timber_logs.jpg",
+    "thumbnail": "assets/images/timber_logs.jpg"
+  },
+  {
+    "id": "project-36",
+    "title": "Woodwork Workshop Assembly & Fabrication",
+    "category": "trade",
+    "year": "2025",
+    "description": "A view inside our custom fabrication workshop, showing church sanctuary benches and other bespoke furniture items during hand assembly.",
+    "image": "assets/images/workshop_assembly.jpg",
+    "thumbnail": "assets/images/workshop_assembly.jpg"
+  },
+  {
+    "id": "project-37",
+    "title": "Premium White High-Gloss Wardrobe",
+    "category": "home",
+    "year": "2026",
+    "description": "Custom wall-fitted bedroom sliding closet doors with high-gloss white laminate finish, metal handles, and integrated interior shelving units.",
+    "image": "assets/images/wardrobe_white_gloss.jpg",
+    "thumbnail": "assets/images/wardrobe_white_gloss.jpg"
+  },
+  {
+    "id": "project-38",
+    "title": "U-Shaped Executive Conference Boardroom Table",
+    "category": "office",
+    "year": "2025",
+    "description": "Bespoke executive conference room table layout featuring a large U-shaped dark teak wood desk structure and integrated drawer compartments.",
+    "image": "assets/images/conference_table.jpg",
+    "thumbnail": "assets/images/conference_table.jpg"
+  },
+  {
+    "id": "project-39",
+    "title": "Modern Low-Platform Bed & Walnut Headboard",
+    "category": "home",
+    "year": "2026",
+    "description": "A customized master bedroom setup with a low teak platform bed frame, integrated bedside drawer stands, and solid wood backing panels.",
+    "image": "assets/images/bedroom_wood_panel.jpg",
+    "thumbnail": "assets/images/bedroom_wood_panel.jpg"
+  },
+  {
+    "id": "project-40",
+    "title": "Modular Office Cubicles & Desk Layouts",
+    "category": "office",
+    "year": "2025",
+    "description": "Custom office cubicle partitions featuring wood veneer desk units, glass separator borders, and ergonomic workspaces.",
+    "image": "assets/images/office_workspace.jpg",
+    "thumbnail": "assets/images/office_workspace.jpg"
+  },
+  {
+    "id": "project-41",
+    "title": "Color-Themed Kindergarten Classroom Setup",
+    "category": "school",
+    "year": "2026",
+    "description": "Bespoke classroom layouts showing matching bright green and blue student tables, customized ergonomic plastic chairs, and window frames.",
+    "image": "assets/images/preschool_classroom.jpg",
+    "thumbnail": "assets/images/preschool_classroom.jpg"
+  }
+]

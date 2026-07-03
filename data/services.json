@@ -1,0 +1,58 @@
+[
+  {
+    "id": "furniture",
+    "title": "Custom Furniture Design",
+    "icon": "home-icon",
+    "description": "Bespoke handcrafted furniture built to last. We design and manufacture custom solid wood dining tables, wardrobes, beds, and executive office desks.",
+    "features": [
+      "100% genuine seasoned teak, rosewood, and mahogany",
+      "Tailor-made designs matching your spatial requirements",
+      "Premium eco-friendly wood polish and scratch-resistant finishes",
+      "Traditional joinery techniques combined with modern hardware",
+      "Lifetime warranty against structural craft issues"
+    ],
+    "pricing": "Contact for Custom Quote"
+  },
+  {
+    "id": "doors",
+    "title": "Premium Wooden Doors & Windows",
+    "icon": "outdoor-icon",
+    "description": "Architectural entryways and window frames. From heavy solid wood main doors with intricate carvings to clean, modern flush doors and sound-insulated window frames.",
+    "features": [
+      "Intricately carved traditional main entrance doors",
+      "Weatherproof exterior treatments and heavy-duty seals",
+      "Bespoke door frames matching standard and custom wall profiles",
+      "High-security lock and hinges pre-installation alignment",
+      "Custom timber window designs (casement, sliding, and traditional)"
+    ],
+    "pricing": "Contact for Quote"
+  },
+  {
+    "id": "cabinets",
+    "title": "Modular Kitchens & Cabinetry",
+    "icon": "kitchen-icon",
+    "description": "Transform your home storage with modular kitchens, TV consoles, and floor-to-ceiling wardrobes. We optimize spatial flow using modern organizer trays and premium soft-close sliders.",
+    "features": [
+      "Boiling Water Resistant (BWR) marine plywood core structures",
+      "High-pressure laminate, acrylic, or natural wood veneer facades",
+      "Premium soft-close hinges and hydraulic lift cabinets",
+      "Integrated pull-out baskets and modular corner units",
+      "Custom wall panels and floating console shelves"
+    ],
+    "pricing": "Starting at ₹40,000"
+  },
+  {
+    "id": "trading",
+    "title": "Timber Sourcing & Trading",
+    "icon": "bath-icon",
+    "description": "We source and supply certified, high-grade raw logs and cut timber for commercial and residential construction projects. Wholesale and retail traders.",
+    "features": [
+      "Sustainably sourced teak, mahogany, sal wood, and pine",
+      "Custom sizing, planing, and precision cutting services",
+      "Moisture-controlled kiln seasoning to prevent wrapping",
+      "Bulk order supply for contractors and builders",
+      "Authentic quality certifications provided"
+    ],
+    "pricing": "Wholesale / Retail Pricing"
+  }
+]
