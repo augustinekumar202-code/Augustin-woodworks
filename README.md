@@ -1,6 +1,6 @@
-# Augustin Woodworks & Traders - Portfolio Website
+# Augustine Woodworks & Traders - Portfolio Website
 
-A fast, responsive, and modern small business website built for **Augustin Woodworks & Traders**, a premium custom solid wood furniture manufacturing, designer doors, modular cabinetry, and timber trading company located in Chintamani, Karnataka. The site is optimized for speed, mobile-first design, SEO, and accessibility.
+A fast, responsive, and modern small business website built for **Augustine Woodworks & Traders**, a premium custom solid wood furniture manufacturing, designer doors, modular cabinetry, and timber trading company located in Chintamani, Karnataka. The site is optimized for speed, mobile-first design, SEO, and accessibility.
 
 ## Live Demo
 The site is configured to be hosted for free on **GitHub Pages**. Once pushed to your repository, it will be available at:
@@ -103,7 +103,7 @@ To edit client reviews:
     ```bash
     git init
     git add .
-    git commit -m "Initial commit - Augustin Woodworks & Traders"
+    git commit -m "Initial commit - Augustine Woodworks & Traders"
     ```
 2.  **Link to GitHub & Push**:
     Create a repository on GitHub, then execute:
